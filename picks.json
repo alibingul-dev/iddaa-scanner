@@ -104,5 +104,21 @@
 "fair": 1.21,
 "ev": 0.7532,
 "status": "open"
+},
+"3331905-2": {
+"first_seen": "2026-11-28T18:50:37.616820+00:00",
+"id": 3331905,
+"home": "SC Cambuur",
+"away": "Sparta Rotterdam",
+"kickoff": "2026-11-28T20:00:00+00:00",
+"mbc": 1,
+"lg": "N1",
+"fd_home": "Cambuur",
+"fd_away": "Sparta Rotterdam",
+"pick": "2",
+"odd": 3.36,
+"fair": 3.21,
+"ev": 0.0473,
+"status": "open"
 }
 }
