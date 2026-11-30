@@ -119,6 +119,8 @@
 "odd": 3.36,
 "fair": 3.21,
 "ev": 0.0473,
-"status": "open"
+"status": "lost",
+"result": "X",
+"score": "2-2"
 }
 }
