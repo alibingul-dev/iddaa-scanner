@@ -124,5 +124,21 @@
 "status": "lost",
 "result": "X",
 "score": "2-2"
+},
+"3349103-1": {
+"first_seen": "2026-12-04T16:53:20.789398+00:00",
+"id": 3349103,
+"home": "Würzburg",
+"away": "Vik. Köln",
+"kickoff": "2026-12-05T13:00:00+00:00",
+"mbc": 2,
+"lg": "D1",
+"fd_home": "Augsburg",
+"fd_away": "FC Koln",
+"pick": "1",
+"odd": 4.0,
+"fair": 2.11,
+"ev": 0.8938,
+"status": "open"
 }
 }
