@@ -140,5 +140,21 @@
 "fair": 2.11,
 "ev": 0.8938,
 "status": "open"
+},
+"3352483-1": {
+"first_seen": "2026-12-05T07:29:03.790984+00:00",
+"id": 3352483,
+"home": "Başakşehir",
+"away": "Fenerbahçe",
+"kickoff": "2026-12-05T16:00:00+00:00",
+"mbc": 1,
+"lg": "T1",
+"fd_home": "Buyuksehyr",
+"fd_away": "Fenerbahce",
+"pick": "1",
+"odd": 4.06,
+"fair": 3.83,
+"ev": 0.0593,
+"status": "open"
 }
 }
