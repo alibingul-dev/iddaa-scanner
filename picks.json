@@ -156,5 +156,37 @@
 "fair": 3.83,
 "ev": 0.0593,
 "status": "open"
+},
+"3356184-2": {
+"first_seen": "2026-12-06T16:59:05.403408+00:00",
+"id": 3356184,
+"home": "Estoril Praia",
+"away": "Vitoria Guimaraes",
+"kickoff": "2026-12-06T18:00:00+00:00",
+"mbc": 1,
+"lg": "P1",
+"fd_home": "Estoril",
+"fd_away": "Guimaraes",
+"pick": "2",
+"odd": 2.3,
+"fair": 2.16,
+"ev": 0.0639,
+"status": "open"
+},
+"3356762-2": {
+"first_seen": "2026-12-06T16:59:05.403408+00:00",
+"id": 3356762,
+"home": "S.Gijon",
+"away": "Granada",
+"kickoff": "2026-12-06T17:30:00+00:00",
+"mbc": 1,
+"lg": "SP2",
+"fd_home": "Sp Gijon",
+"fd_away": "Granada",
+"pick": "2",
+"odd": 3.26,
+"fair": 3.13,
+"ev": 0.0428,
+"status": "open"
 }
 }
