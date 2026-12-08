@@ -139,7 +139,9 @@
 "odd": 4.0,
 "fair": 2.11,
 "ev": 0.8938,
-"status": "open"
+"status": "won",
+"result": "1",
+"score": "2-0"
 },
 "3352483-1": {
 "first_seen": "2026-12-05T07:29:03.790984+00:00",
@@ -155,7 +157,9 @@
 "odd": 4.06,
 "fair": 3.83,
 "ev": 0.0593,
-"status": "open"
+"status": "lost",
+"result": "X",
+"score": "2-2"
 },
 "3356184-2": {
 "first_seen": "2026-12-06T16:59:05.403408+00:00",
@@ -171,7 +175,9 @@
 "odd": 2.3,
 "fair": 2.16,
 "ev": 0.0639,
-"status": "open"
+"status": "lost",
+"result": "X",
+"score": "0-0"
 },
 "3356762-2": {
 "first_seen": "2026-12-06T16:59:05.403408+00:00",
@@ -187,6 +193,8 @@
 "odd": 3.26,
 "fair": 3.13,
 "ev": 0.0428,
-"status": "open"
+"status": "lost",
+"result": "X",
+"score": "0-0"
 }
 }
