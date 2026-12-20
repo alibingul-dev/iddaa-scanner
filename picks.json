@@ -212,5 +212,37 @@
 "fair": 3.39,
 "ev": 0.0361,
 "status": "open"
+},
+"3391763-1": {
+"first_seen": "2026-12-20T14:21:56.609584+00:00",
+"id": 3391763,
+"home": "Go Ahead Eagles",
+"away": "Ajax",
+"kickoff": "2026-12-20T15:45:00+00:00",
+"mbc": 1,
+"lg": "N1",
+"fd_home": "Go Ahead Eagles",
+"fd_away": "Ajax",
+"pick": "1",
+"odd": 4.95,
+"fair": 4.76,
+"ev": 0.0392,
+"status": "open"
+},
+"3392721-2": {
+"first_seen": "2026-12-20T14:21:56.609584+00:00",
+"id": 3392721,
+"home": "Beşiktaş",
+"away": "Rizespor",
+"kickoff": "2026-12-20T16:00:00+00:00",
+"mbc": 1,
+"lg": "T1",
+"fd_home": "Besiktas",
+"fd_away": "Rizespor",
+"pick": "2",
+"odd": 7.49,
+"fair": 7.06,
+"ev": 0.061,
+"status": "open"
 }
 }
