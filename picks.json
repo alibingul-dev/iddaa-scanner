@@ -250,5 +250,21 @@
 "status": "lost",
 "result": "1",
 "score": "3-0"
+},
+"3409924-1": {
+"first_seen": "2026-12-29T17:07:29.084533+00:00",
+"id": 3409924,
+"home": "Benfica B",
+"away": "Sporting Lisbon B",
+"kickoff": "2026-12-30T18:00:00+00:00",
+"mbc": 3,
+"lg": "P1",
+"fd_home": "Benfica",
+"fd_away": "Sp Lisbon",
+"pick": "1",
+"odd": 2.09,
+"fair": 1.74,
+"ev": 0.198,
+"status": "open"
 }
 }
