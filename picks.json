@@ -268,5 +268,21 @@
 "status": "won",
 "result": "1",
 "score": "3-1"
+},
+"3423260-2": {
+"first_seen": "2027-01-01T15:44:22.063046+00:00",
+"id": 3423260,
+"home": "Clermont",
+"away": "Pau",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"mbc": 1,
+"lg": "F2",
+"fd_home": "Clermont",
+"fd_away": "Pau FC",
+"pick": "2",
+"odd": 2.46,
+"fair": 2.35,
+"ev": 0.047,
+"status": "open"
 }
 }
